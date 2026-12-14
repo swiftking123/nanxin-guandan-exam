@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 438 227" fill="#1e1e1b">
+ <defs>
+  <path id="star" d="M0 -17Q2 -2 13 0Q2 2 0 17Q-2 2 -13 0Q-2 -2 0 -17"/>
+  <path id="heart" d="M0 12C-2 9 -12 3 -12 -4C-12 -12 -4 -14 0 -7C4 -14 12 -12 12 -4C12 3 2 9 0 12Z"/>
+  <path id="spade" d="M0 -13C-3 -8 -12 -4 -12 2C-12 9 -5 10 -1 5Q-2 10 -5 12H5Q2 10 1 5C5 10 12 9 12 2C12 -4 3 -8 0 -13"/>
+  <path id="club" d="M-4 -2A6.3 6.3 0 1 1 4 -2C17 -6 13 15 1 6Q2 10 5 12H-5Q-2 10 -1 6C-13 15 -17 -6 -4 -2"/>
+  <path id="diamond" d="M0 -13L10 0 0 13 -10 0Z"/>
+  <pattern id="dots" width="4.5" height="4.5" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><circle cx="2.25" cy="2.25" r=".98" fill="#ffefd8"/></pattern>
+  <g id="ace">
+   <rect width="67" height="99" rx="5.5" fill="#fffdf2" stroke="#1e1e1b" stroke-width="2.6"/>
+   <path d="M5 20.5H10V19H8.7L9.8 16H15L16 19H14.6V20.5H21V19H19.5L14 5H12L6.6 19H5ZM10.4 14.1L12.5 8.8L14.4 14.1Z"/>
+  </g>
+ </defs>
+ <circle fill="#e44a30" cx="237" cy="137" r="113"/>
+ <path fill="url(#dots)" opacity=".45" d="M348 121a113 113 0 0 1-47 108H140Z"/>
+ <!-- Tail and kerchief -->
+ <path d="M269 220C310 180 377 199 368 152C365 134 346 135 346 114C347 96 374 91 388 111C423 160 390 211 338 235Z"/>
+ <path fill="none" stroke="#fbf4e4" stroke-width="2.3" stroke-linecap="round" d="M365 106Q379 107 384 122"/>
+ <path d="M153 231C164 177 188 153 219 151C278 138 310 149 354 232Z"/>
+ <path fill="#e5462d" stroke="#201f1c" stroke-linejoin="round" stroke-width="3.2" d="M286 164Q321 121 364 137L352 149L366 152Q332 167 294 174Q328 170 344 194L329 192L329 201Q308 186 281 177Z"/>
+ <path d="M292 170Q313 147 346 144Q319 150 307 163L327 159Z M297 175Q315 174 326 185Z"/>
+ <path fill="#e5462d" stroke="#201f1c" stroke-width="3.5" d="M175 159Q251 177 287 151Q306 154 299 173Q280 192 205 205Q183 196 175 159"/>
+ <path fill="#211f1a" d="M213 196Q245 181 285 174Q240 188 213 196"/>
+ <g transform="rotate(-7 226 102)">
+  <!-- Ears, face and whiskers -->
+  <path d="M146 88Q133 13 141 11Q147 7 191 45Q220 36 254 44Q297 8 304 14Q309 21 301 80Q317 104 315 127L309 124L316 134L308 134C306 165 260 181 217 179C180 179 138 166 133 140L126 142L132 130L125 133Q125 112 146 88Z"/>
+  <path fill="#eb5037" d="M152 69L147 27Q165 41 176 52L161 51L166 59L158 57Z M273 52L296 28Q296 46 292 66L288 57L283 61L284 54Z"/>
+  <g stroke="#1e1e1b" fill="none" stroke-linecap="round">
+   <path stroke-width="3.3" d="M151 110L107 96M144 120L102 123M285 118L338 105M293 126L335 131M292 134L324 147"/>
+  </g>
+  <path fill="#fff8e8" d="M158 93Q156 70 184 69Q164 73 158 93"/>
+  <path fill="#fff8e8" d="M163 100C166 76 194 70 203 90C214 113 183 128 167 114Q162 109 163 100Z"/>
+  <ellipse cx="182.5" cy="99.6" rx="10.6" ry="15.1" transform="rotate(9 182.5 99.6)"/>
+  <circle cx="186.5" cy="93.5" r="3" fill="#fff9ea"/>
+  <path fill="#fffaec" d="M235 87C248 79 274 90 278 107Q259 100 236 109C232 110 230 106 234 103Q249 95 263 97Q253 90 236 91C233 91 232 88 235 87Z"/>
+  <g stroke="#e84a30" stroke-width="3.2" stroke-linecap="round"><path d="M160 123l-4 6m11 -6l-4 7m11 -6l-4 6M268 118l-5 7m13 -7l-5 8m12 -7l-5 7"/></g>
+  <path d="M204 116Q213 113 220 116Q217 122 212 124Z" fill="#fffaec"/>
+  <path d="M192 132Q206 134 213 124Q224 134 237 129Q215 166 192 132Z" fill="#fff9ed"/>
+  <path fill="#ec4b31" d="M201 142Q217 134 228 141Q214 160 201 142Z"/>
+  <path fill="none" stroke="#fffaec" stroke-linecap="round" stroke-width="3.9" d="M186 127Q197 140 213 124Q228 139 242 124"/>
+ </g>
+ <!-- Four aces -->
+<g transform="translate(-8 33) scale(.88)">
+ <g transform="translate(137 202) rotate(-47) translate(-34 -111)">
+  <use xlink:href="#ace"/><use xlink:href="#spade" transform="translate(13 30) scale(.51)"/><use xlink:href="#spade" transform="translate(33 52) scale(1.15)"/>
+ </g>
+ <g transform="translate(139 202) rotate(-26) translate(-34 -119)" fill="#df3d28">
+  <use xlink:href="#ace"/><use xlink:href="#heart" transform="translate(13 30) scale(.52)"/><use xlink:href="#heart" transform="translate(34 53) scale(1.13)"/>
+ </g>
+ <g transform="translate(141 202) rotate(-5) translate(-34 -120)">
+  <use xlink:href="#ace"/><use xlink:href="#club" transform="translate(13 30) scale(.52)"/><use xlink:href="#club" transform="translate(34 53) scale(1.15)"/>
+ </g>
+ <g transform="translate(141 202) rotate(16) translate(-34 -111)" fill="#df3d28">
+  <use xlink:href="#ace"/><use xlink:href="#diamond" transform="translate(13 30) scale(.52)"/><use xlink:href="#diamond" transform="translate(33 51) scale(1.32)"/>
+ </g>
+ </g>
+<!-- Paws -->
+ <path d="M107 231C97 222 77 210 82 191C84 181 96 177 105 181C109 168 123 166 131 173C140 158 162 165 164 179C179 168 194 186 188 202L196 233Z"/>
+ <path d="M82 196Q88 172 108 185Q113 164 133 176Q149 153 166 180Q189 173 188 200" fill="none" stroke="#201f1c" stroke-width="3"/>
+ <path stroke-width="2.4" stroke-linecap="round" fill="none" stroke="#fff9ed" d="M106 184Q104 190 110 196M132 176Q128 182 134 188M165 180Q160 183 160 190"/>
+ <path d="M235 228C230 211 238 194 253 195Q266 182 281 195Q303 196 302 228" />
+ <path stroke-width="2.5" stroke-linecap="round" fill="none" stroke="#fff9ed" d="M234 213Q236 195 252 195Q265 180 281 194Q299 194 303 212M256 211Q253 215 254 224M280 210Q284 214 283 224"/>
+ <use xlink:href="#star" transform="translate(94 42) rotate(8) scale(.99)"/>
+ <use xlink:href="#star" transform="translate(51 79) rotate(-9) scale(.6)" fill="#db412b"/>
+ <use xlink:href="#star" transform="translate(353 51) rotate(5) scale(1.12)" fill="#db412b"/>
+ <use xlink:href="#star" transform="translate(385 73) scale(.6)"/>
+ <path d="M14 164L1 156Q-2 153 3 151L16 160ZM16 174L3 176Q1 179 5 181L17 177ZM25 187L14 197Q14 202 18 200L27 189Z"/>
+</svg>
